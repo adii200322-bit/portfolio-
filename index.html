@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Jayarajan · Portfolio</title>
+<meta name="claude:search" content="A bright, playful engineering portfolio for a mechanical and mechatronics engineer: sunny yellow hero with a tilted portrait and stickers, a scrolling skills ticker, colourful project cards that open full project pages with text and photos in between, CAD designs, experience, skills and flip-over certificate cards. Like a personal CV website with a fun, colourful style.">
+<meta name="description" content="Aditya Jayarajan: mechanical engineer and M.Eng. Mechatronics & Robotics student at Hochschule Schmalkalden, open to Werkstudent and internship roles in Germany.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: energetic, curious, friendly; an engineer who enjoys building things.
+   IDEA: a maker's sticker-covered workbench notebook: bright fields, tilted stickers, colour-coded projects.
+   PICTURE: sunny hero with a tilted portrait on a cobalt offset block and two stickers.
+   COLOUR and TYPE: sun yellow, cobalt, coral, mint and lilac on a clean cool white; Outfit + Inter.
+   LAYOUT: hero, ticker, projects first (each opens a full story page), experience, CAD, skills, education, certificates, contact. */
+:root{color-scheme:light dark;
+--bg:light-dark(color-mix(in srgb,var(--l) 40%,#fff),var(--d0));--paper:light-dark(color-mix(in srgb,var(--l) 12%,#fff),color-mix(in srgb,var(--d1) 55%,var(--d0)));--ink:light-dark(var(--d0),var(--l));--muted:light-dark(color-mix(in srgb,var(--d0) 72%,var(--l)),color-mix(in srgb,var(--l) 72%,var(--d0)));--line:light-dark(color-mix(in srgb,var(--d0) 15%,transparent),color-mix(in srgb,var(--l) 16%,transparent));--heroBg:var(--d1);--heroInk:var(--l);--dk:var(--d0);--d0:#0D213A;--d1:#0D213A;--l:#F7F5F0;--bg:light-dark(#F8F9FB,#0D213A);--paper:light-dark(#FFFFFF,color-mix(in srgb,#0D213A 82%,#F7F5F0));--ink:light-dark(#0D213A,#F7F5F0);--muted:light-dark(#343A40,color-mix(in srgb,#E7E5E0 78%,#0D213A));--line:light-dark(#E4E8EE,color-mix(in srgb,#F7F5F0 16%,transparent));--pri:#0D213A;--onP:#F7F5F0;--hl:#E0B76A;--onH:#0D213A;--a1:#E0B76A;--o1:#0D213A;--a2:light-dark(#0D213A,#E7E5E0);--o2:light-dark(#F7F5F0,#0D213A);--a3:light-dark(#343A40,#E0B76A);--o3:light-dark(#F7F5F0,#0D213A);--a4:light-dark(#E7E5E0,#343A40);--o4:light-dark(#0D213A,#F7F5F0);--a5:light-dark(#0D213A,#FFFFFF);--o5:light-dark(#FFFFFF,#0D213A);}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Outfit,Inter,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}img{max-width:100%;display:block}button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)}
+.band{padding:clamp(56px,8vw,100px) 0}
+:focus-visible{outline:3px solid var(--hl);outline-offset:3px;border-radius:6px}
+.c-coral{--c:var(--a1);--on:var(--o1)}.c-mint{--c:var(--a2);--on:var(--o2)}.c-blue{--c:var(--a3);--on:var(--o3)}.c-lilac{--c:var(--a4);--on:var(--o4)}.c-sun{--c:var(--a5);--on:var(--o5)}
+.c-light{--c:var(--l);--on:var(--d0)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body .contact{background:#0D213A}body .contact .btn.y{background:#E0B76A}body .hero .c-mint{--c:#E7E5E0;--on:#0D213A}body .hero .c-lilac{--c:#343A40;--on:#F7F5F0}
+body .nav{background:#0D213A;border-bottom:1px solid rgba(224,183,106,.6);color:#F7F5F0;backdrop-filter:none}
+body .logo{gap:14px;color:#fff;font:600 19px Outfit,sans-serif}
+body .logo b{font:800 19px Outfit,sans-serif;letter-spacing:.03em}
+body .logo .dv{width:2px;height:26px;background:#E0B76A;border-radius:2px}
+body .links{gap:4px 8px}
+body .links a{color:rgba(247,245,240,.86);border-radius:0;padding:10px 4px;margin:0 8px;position:relative;background:none!important}
+body .links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:3px;border-radius:3px;background:#E0B76A;transform:scaleX(0);transition:transform .25s}
+body .links a:hover,body .links a.on{color:#fff}body .links a:hover::after,body .links a.on::after{transform:none}
+body #mb{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+@media(max-width:920px){body .links{background:#0D213A;border-color:rgba(224,183,106,.4)}body .links a{margin:0}body .links a::after{right:auto;width:40px}}
+body .hero{background:#0D213A;color:#fff;isolation:isolate}
+body .hero{background:linear-gradient(118deg,transparent 38%,rgba(225,232,241,.10) 47%,rgba(235,240,246,.22) 54%,transparent 57%),linear-gradient(115deg,#0D213A 0 36%,#132845 46%,#1b3352 54%,#16304d 58%,#0D213A 63%)}
+body .nav .wrap,body .hero .wrap{max-width:1340px}
+body .hero::before{background:linear-gradient(118deg,light-dark(#41546c,#22344c) 0%,light-dark(#9aa7b6,#2a3b54) 4%,light-dark(#dde2e9,#2f425c) 10%,light-dark(#eef1f5,#33475f) 20%,light-dark(#f8f9fb,#3a4e67) 45%,light-dark(#ffffff,#3e526b) 100%);clip-path:polygon(57% 0,100% 0,100% 100%,43% 100%);mask-image:none;background-size:auto;z-index:-1}
+body .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,light-dark(#e3e7ed,#24354d),light-dark(#d6dce4,#283a52));clip-path:polygon(43% 100%,48.4% 88%,92% 88%,86% 100%);z-index:-1}
+.cn{position:absolute;right:0;bottom:0;width:9%;height:22%;background:#0D213A;clip-path:polygon(100% 0,100% 100%,0 100%);z-index:-1}
+.sb{position:absolute;left:-2%;bottom:0;width:16%;height:60%;background:linear-gradient(90deg,transparent,rgba(40,66,98,.55),transparent);transform:skewX(-34deg);z-index:-1}
+.gl{position:absolute;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,#E0B76A 25%,#F3DDA8 60%,transparent);transform-origin:left center;z-index:-1;pointer-events:none}
+.gl.a{left:-2%;top:92%;width:54%;transform:rotate(-15deg)}
+.gl.b{left:46%;top:86%;width:44%;height:2px;transform:rotate(0deg);opacity:.0}
+.gl.c{left:87%;top:25%;width:20%;transform:rotate(-33deg)}
+.dots{position:absolute;width:92px;height:160px;background-image:radial-gradient(rgba(247,245,240,.45) 1.6px,transparent 2px);background-size:23px 23px;z-index:-1;pointer-events:none}
+.dots.l{left:18px;top:56px}
+.dots.r{right:24px;top:44%;background-image:radial-gradient(rgba(20,38,61,.35) 1.6px,transparent 2px)}
+body .hi{background:transparent;color:#fff;border:1.5px solid #E0B76A;padding:10px 20px;gap:12px;box-shadow:none;font-size:15px}
+body .hero h1{color:#fff;font-size:clamp(48px,7.2vw,116px)}
+body .hero .role{font-size:clamp(17px,1.5vw,21px)}
+body .hero .line{font-size:clamp(16px,1.35vw,20px)}
+body .links{font-size:16px;font-weight:600}
+body .meta{font-size:16px}
+body .hero .role{transform:none;border-radius:8px;padding:8px 18px;background:#E0B76A;color:#0D213A;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+body .hero .line{color:rgba(247,245,240,.88);opacity:1}
+body .meta{opacity:1;color:rgba(247,245,240,.9);gap:10px 0;margin-top:18px}
+body .meta span{display:inline-flex;align-items:center;gap:9px;padding:0 16px;border-left:2px solid #E0B76A;line-height:1.2}
+body .meta span:first-child{padding-left:0;border-left:0}
+body .meta svg{color:#fff;flex:none}
+body .hero .btn{border:0;box-shadow:0 8px 22px rgba(0,0,0,.28);min-height:54px;padding:0 24px;gap:10px;font-size:16px}
+body .hero .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.32)}
+body .hero .btn.pr{background:linear-gradient(180deg,#EAC783,#E0B76A);color:#0D213A;outline:2px solid rgba(255,255,255,.18);outline-offset:-4px}
+body .hero .btn:not(.pr){background:#fff;color:#0D213A}
+body .ph{width:min(100%,370px)}
+@media(min-width:821px){body .hero .wrap{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
+body .hero .line{max-width:46ch}
+body .hero .cta{flex-wrap:wrap;gap:14px}
+body .ph::before{background:linear-gradient(160deg,#E6C27E,#E0B76A);border-radius:20px;transform:translate(30px,26px) rotate(4deg)}
+body .ph img{border-radius:20px;border:4px solid #E0B76A;transform:rotate(-2.5deg);box-shadow:0 24px 50px rgba(5,12,25,.45)}
+body .stk{animation:none;font-size:15px;padding:10px 18px;display:inline-flex;align-items:center;gap:8px}
+body .stk.a{background:#E0B76A;color:#0D213A;top:5%;left:-16%;transform:rotate(-9deg)}
+body .stk.b{background:#fff;color:#0D213A;bottom:6%;right:-14%;transform:rotate(5deg)}
+body .stats{position:relative}
+@media(max-width:820px){.cn,.sb{display:none}body .hero{background:#0D213A}body .hero::before,body .hero::after{clip-path:polygon(100% 0,100% 0,100% 34%,0 54%,0 54%,0 34%);opacity:.0}.gl,.dots{display:none}body .meta{flex-direction:column;align-items:flex-start;gap:8px}body .meta span{border-left:0;padding:0}body .ph{margin:28px 0 20px 18px;width:min(74%,290px)}body .stk.a{left:-6%}body .stk.b{right:-6%}}
+</style>
+</head>
+<body>
+
+<!-- =====================================================================
+     YOUR CONTENT. Everything on the site is written from this block.
+     Each project has a "story": p = paragraph, h = heading, list = bullets,
+     img = one photo, row = photos side by side ("r" = width ÷ height).
+     ===================================================================== -->
+<script type="application/json" id="content">
+{
+  "name": "Aditya Jayarajan",
+  "role": "Mechanical Engineer · M.Eng. Mechatronics & Robotics",
+  "line": "I design, build and test mechanical and mechatronic systems, from CAD and simulation through fabrication and experiments.",
+  "status": "Open to Werkstudent & internship roles in Germany",
+  "location": "Schmalkalden, Germany",
+  "availability": "Available immediately · 20 hrs/week",
+  "photo": "img/aditya-studio.jpg",
+  "cv": "Aditya_Jayarajan_CV.pdf",
+  "stats": [
+    {
+      "v": "9.14",
+      "l": "B.Tech. CGPA (of 10)"
+    },
+    {
+      "v": "Gold",
+      "l": "Research Day 2025 medal"
+    },
+    {
+      "v": "2",
+      "l": "Conference papers presented"
+    },
+    {
+      "v": "54",
+      "l": "Composite specimens made"
+    }
+  ],
+  "projects": [
+    {
+      "id": "sma-pulley",
+      "color": "coral",
+      "tag": "Mechatronics",
+      "badge": "Gold Medal",
+      "date": "Jun – Dec 2024",
+      "title": "SMA-Actuated Robotic Pulley System",
+      "short": "A compact, silent pulley that lifts loads with NiTi shape-memory wire in place of a motor.",
+      "cover": "img/proj/pulley-cad.jpg",
+      "role": "B.Tech. team project (3), SRM IST",
+      "tools": [
+        "CATIA V5",
+        "Arduino Uno",
+        "LDR sensor",
+        "Servo",
+        "NiTi wire",
+        "Welding & soldering"
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "Motors and hydraulics are heavy, noisy and bulky. Our question was simple: could a heated shape-memory wire do the lifting instead? This pulley system was the answer, and it won the Gold Medal at SRM Research Day 2025."
+        },
+        {
+          "t": "h",
+          "x": "The idea"
+        },
+        {
+          "t": "p",
+          "x": "NiTi (Nitinol) wire contracts when it is heated past its transition temperature and relaxes again as it cools. Coiled into a spring and connected to a pulley, that contraction becomes a lifting stroke with no motor and almost no noise."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pulley-sma-test.jpg",
+          "cap": "First check: the NiTi spring contracting under heat",
+          "r": 0.443
+        },
+        {
+          "t": "h",
+          "x": "Designing it"
+        },
+        {
+          "t": "p",
+          "x": "I modelled the support frame, a base plate with a mast that carries the pulley and the wire, and the pulley itself on twin bearing supports."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pulley-frame-cad.jpg",
+              "cap": "Support frame in CATIA V5",
+              "r": 1.693
+            },
+            {
+              "src": "img/proj/pulley-cad.jpg",
+              "cap": "Pulley and bearing-support assembly",
+              "r": 1.745
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Building it"
+        },
+        {
+          "t": "p",
+          "x": "We cut and welded the frame, mounted the pulley and soldered the control electronics by hand."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pulley-fabrication.jpg",
+              "cap": "Fabricating the frame",
+              "r": 0.749
+            },
+            {
+              "src": "img/proj/pulley-soldering.jpg",
+              "cap": "Soldering the electronics",
+              "r": 0.673
+            },
+            {
+              "src": "img/proj/pulley-frame.jpg",
+              "cap": "The assembled frame",
+              "r": 0.581
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Making it respond"
+        },
+        {
+          "t": "p",
+          "x": "An Arduino Uno reads an LDR light sensor and drives a servo, so the system reacts to its surroundings instead of waiting for a manual switch."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pulley-electronics.jpg",
+              "cap": "Electronics on the rig",
+              "r": 0.417
+            },
+            {
+              "src": "img/proj/pulley-wiring.jpg",
+              "cap": "Testing the sensor circuit",
+              "r": 0.642
+            },
+            {
+              "src": "img/proj/pulley-arduino.jpg",
+              "cap": "The Arduino control code",
+              "r": 0.745
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Testing"
+        },
+        {
+          "t": "p",
+          "x": "We compared two wire diameters, 0.5 mm and 1 mm, measuring force output, actuation speed and thermal recovery."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pulley-testing.jpg",
+              "cap": "Load test with the 1 mm wire",
+              "r": 0.839
+            },
+            {
+              "src": "img/proj/pulley-testing2.jpg",
+              "cap": "Lifting an everyday object",
+              "r": 0.754
+            },
+            {
+              "src": "img/proj/pulley-prototype.jpg",
+              "cap": "The finished prototype",
+              "r": 0.462
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "What we found"
+        },
+        {
+          "t": "list",
+          "items": [
+            "The 1 mm wire lifted everyday objects from 7 g to 144 g, and loads up to 221 g; its limit was about 230 g",
+            "The 0.5 mm wire lifted only a 7 g load, so it suits very light tasks",
+            "Wire diameter drives lifting capacity: 1 mm is the practical choice for moderate loads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smp-almanac",
+      "color": "mint",
+      "tag": "Master's research",
+      "badge": "Ongoing",
+      "date": "2026 –",
+      "title": "Shape-Memory Filament Almanac",
+      "short": "Building a tested design guide for 3D-printed parts that change shape when heated.",
+      "cover": "img/proj/smp-strip.jpg",
+      "role": "Student researcher, Hochschule Schmalkalden × kulnet",
+      "tools": [
+        "SolidWorks",
+        "FDM 3D printing",
+        "MM-25 SMP filament",
+        "Test planning",
+        "Technical documentation"
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "Shape-memory polymer (SMP) filament lets a printed part hold a temporary shape and spring back to its original one when heated. It's exciting, but there's no reliable rulebook for designing with it. This project is building that rulebook: an experimentally validated 'almanac' for designing, printing, programming and activating SMP parts."
+        },
+        {
+          "t": "h",
+          "x": "The material"
+        },
+        {
+          "t": "p",
+          "x": "I started by identifying and documenting the filament: MM-25 shape-memory filament from Kyoraku, 1.75 mm, printing at 190–210 °C."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/smp-box.jpg",
+              "cap": "MM-25 shape-memory filament",
+              "r": 0.75
+            },
+            {
+              "src": "img/proj/smp-spool.jpg",
+              "cap": "The transparent SMP spool",
+              "r": 0.75
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "The reference specimen"
+        },
+        {
+          "t": "p",
+          "x": "Every test needs a common baseline, so I designed the R1 bending strip, 80 × 10 × 2 mm, in SolidWorks and produced its 1:1 drawing."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/smp-drawing.jpg",
+              "cap": "R1 strip drawing, SolidWorks",
+              "r": 0.773
+            },
+            {
+              "src": "img/proj/smp-strip.jpg",
+              "cap": "The first printed R1 strip",
+              "r": 1.335
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "First print"
+        },
+        {
+          "t": "p",
+          "x": "The first specimen came off the FDM printer cleanly, with a regular layer pattern that the coming tests will build on."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/smp-view1.jpg",
+              "cap": "Layer pattern up close",
+              "r": 0.985
+            },
+            {
+              "src": "img/proj/smp-view2.jpg",
+              "cap": "Top view of the specimen",
+              "r": 0.75
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "What's next"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Print-parameter study: how settings change shape-memory behaviour",
+            "Recovery-ratio and recovery-force tests",
+            "Repeatability across cycles",
+            "Application concepts such as heat-triggered mechanisms, grippers and packaging, leading to a compact demonstrator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pm-composites",
+      "color": "blue",
+      "tag": "Materials",
+      "badge": "B.Tech. major project",
+      "date": "Jan – May 2025",
+      "title": "Powder Metallurgy Al–SiC & Al–Al₂O₃ Composites",
+      "short": "Made and crushed 54 aluminium composite samples to see where they could replace plain aluminium.",
+      "cover": "img/proj/pm-after.jpg",
+      "role": "B.Tech. team project (4), SRM IST",
+      "tools": [
+        "Powder metallurgy",
+        "Ball milling",
+        "Hydraulic compaction",
+        "Muffle-furnace sintering",
+        "Archimedes density",
+        "ANSYS Mechanical"
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "Aluminium matrix composites are light and strong, which makes them interesting for automotive and aerospace parts. We wanted to know how adding silicon carbide or alumina changes the way aluminium behaves when it is squeezed."
+        },
+        {
+          "t": "h",
+          "x": "Making the samples"
+        },
+        {
+          "t": "p",
+          "x": "We made 54 specimens across six compositions: aluminium with 2, 4 and 6% SiC, and with 2, 4 and 6% Al₂O₃. The powders were ball-milled, cold-compacted into pellets on a hydraulic press, then sintered in a muffle furnace."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pm-before.jpg",
+              "cap": "Pellets before sintering",
+              "r": 0.435
+            },
+            {
+              "src": "img/proj/pm-after.jpg",
+              "cap": "The same pellets after sintering",
+              "r": 0.534
+            }
+          ]
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pm-furnace.jpg",
+              "cap": "The muffle furnace",
+              "r": 1.408
+            },
+            {
+              "src": "img/proj/pm-furnace-open.jpg",
+              "cap": "Furnace at sintering temperature",
+              "r": 1.904
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Testing"
+        },
+        {
+          "t": "p",
+          "x": "I measured each pellet's relative density before and after sintering using Archimedes' principle. We then crushed them on a 0.5 MN hydraulic press at a 0.1 s⁻¹ strain rate and built stress–strain curves for every composition."
+        },
+        {
+          "t": "h",
+          "x": "Simulating it"
+        },
+        {
+          "t": "p",
+          "x": "To check the experiments, I modelled the compression of pure aluminium and the 2% composites in ANSYS: geometry, a 1 mm mesh, a compressive load on the top face, and the resulting deformation, strain and stress."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pm-model.jpg",
+              "cap": "Specimen geometry",
+              "r": 1.792
+            },
+            {
+              "src": "img/proj/pm-mesh.jpg",
+              "cap": "1 mm mesh",
+              "r": 0.981
+            }
+          ]
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pm-load.jpg",
+          "cap": "Compressive load applied to the top face",
+          "r": 2.492
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pm-deform.jpg",
+          "cap": "Directional deformation result",
+          "r": 2.493
+        },
+        {
+          "t": "h",
+          "x": "What came out of it"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Ultimate compressive load and stress–strain behaviour for each composition",
+            "A side-by-side comparison of the composites with pure aluminium, showing where they could replace it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titanium-fea",
+      "color": "lilac",
+      "tag": "Simulation",
+      "badge": "2 conference papers",
+      "date": "Mar – Apr 2025",
+      "title": "Finite Element Simulation of Titanium",
+      "short": "ANSYS studies of titanium under compression and forging, presented at two conferences.",
+      "cover": "img/cert/icaamme.jpg",
+      "role": "Paper author and presenter",
+      "tools": [
+        "ANSYS Mechanical",
+        "FEA",
+        "Static structural",
+        "Transient analysis"
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "Titanium is strong, light and corrosion-resistant, but expensive to get wrong in production. Simulation lets you see how it will behave before you cut or forge any metal. I wrote and presented two papers on it."
+        },
+        {
+          "t": "h",
+          "x": "Titanium under compression"
+        },
+        {
+          "t": "p",
+          "x": "'Finite Element Simulation of Titanium under Compression' was presented at ICAAMME'25, the 4th International Conference on Advances in Automobile, Manufacturing, Automation and Mechanical Engineering, at Easwari Engineering College on 19 March 2025."
+        },
+        {
+          "t": "img",
+          "src": "img/cert/icaamme.jpg",
+          "cap": "ICAAMME'25 certificate of participation",
+          "r": 1.398
+        },
+        {
+          "t": "h",
+          "x": "Titanium under forging"
+        },
+        {
+          "t": "p",
+          "x": "'Numerical and Finite Element Simulation of Titanium Components under Forging' (paper D007) was presented at NCETMEA'25, a national conference at SRM IST Ramapuram, on 7 April 2025."
+        },
+        {
+          "t": "img",
+          "src": "img/cert/ncetmea.jpg",
+          "cap": "NCETMEA'25 certificate of participation",
+          "r": 1.294
+        }
+      ]
+    },
+    {
+      "id": "sma-grappler",
+      "color": "sun",
+      "tag": "Robotics",
+      "badge": "Design study",
+      "date": "B.Tech.",
+      "title": "SMA Robotic Grappler Arm",
+      "short": "A lightweight gripper concept that bends like a finger, using shape-memory wire.",
+      "cover": "img/proj/gr-ansys.jpg",
+      "role": "B.Tech. team project (3), SRM IST",
+      "tools": [
+        "ANSYS",
+        "SMA actuators",
+        "3D-printed structure",
+        "Microcontroller control"
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "Most robotic grippers rely on bulky linear actuators. We asked whether a gripper could bend like a human finger instead, using shape-memory actuators to stay small and light."
+        },
+        {
+          "t": "h",
+          "x": "The actuator"
+        },
+        {
+          "t": "p",
+          "x": "After reviewing SMA-based soft actuators, we proposed a curved bending actuator: SMA wire set in a PDMS matrix and reinforced with glass fibre. When the wire heats and contracts, the actuator curls."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/gr-design.jpg",
+          "cap": "Proposed SMA bending-actuator layout",
+          "r": 2.09
+        },
+        {
+          "t": "h",
+          "x": "Simulating the bend"
+        },
+        {
+          "t": "p",
+          "x": "I simulated the curved actuator in ANSYS to see how it deforms, which guided the shape of the gripper's fingers."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/gr-ansys.jpg",
+          "cap": "ANSYS deformation of the curved actuator",
+          "r": 2.108
+        },
+        {
+          "t": "h",
+          "x": "Trying SMA for real"
+        },
+        {
+          "t": "p",
+          "x": "We also ran hands-on actuation tests on SMA springs. The design plans 3D-printed structural parts and microcontroller control, and the project stayed at the design-study stage."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/gr-actuation.jpg",
+          "cap": "SMA actuation test",
+          "r": 0.652
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Part-time Employee",
+      "org": "Menz",
+      "place": "Zella-Mehlis, Germany",
+      "date": "Oct 2026 – Present",
+      "points": [
+        "Support daily operations on an industrial packaging line",
+        "Follow established production workflows and coordinate with the team",
+        "Learning German manufacturing procedures and workplace standards"
+      ],
+      "doc": ""
+    },
+    {
+      "role": "Automotive Engineering Intern",
+      "org": "Honda (Olympia Honda, Khivraj Vahan)",
+      "place": "Chennai, India",
+      "date": "Jun – Jul 2023",
+      "points": [
+        "Supported inspection, maintenance and diagnostics on automotive systems and equipment",
+        "Assisted with technical checks and quality-related documentation",
+        "Saw industrial service and engineering operations first-hand"
+      ],
+      "doc": "img/cert/honda-letter.jpg"
+    }
+  ],
+  "cad": [
+    {
+      "id": "mounting-bracket",
+      "h": "Twin-boss mounting bracket",
+      "tool": "SolidWorks",
+      "img": "img/proj/cad-part1.jpg",
+      "note": "Base plate with two cylindrical bosses, rib supports and bolt holes.",
+      "specs": [
+        {
+          "k": "Format",
+          "v": "SolidWorks part (.SLDPRT)"
+        },
+        {
+          "k": "Main features",
+          "v": "Extrudes, cut-extrudes, ribs and fillets"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "A mounting bracket with a stepped base plate, two cylindrical bosses and triangular ribs that stiffen the raised boss. Bolt holes around the plate fix it in place."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/cad-part1.jpg",
+          "cap": "Twin-boss mounting bracket, SolidWorks model",
+          "r": 1.333
+        }
+      ],
+      "files": [
+        {
+          "name": "Twin-boss mounting bracket (3D model)",
+          "href": "files/cad/Twin_Boss_Mounting_Bracket.SLDPRT",
+          "type": "SolidWorks part · SLDPRT",
+          "size": "324 KB"
+        }
+      ]
+    },
+    {
+      "id": "flanged-elbow",
+      "h": "90° flanged pipe elbow",
+      "tool": "SolidWorks",
+      "img": "img/proj/cad-part2.jpg",
+      "note": "Curved pipe bend with square four-bolt flanges on both ends.",
+      "specs": [
+        {
+          "k": "Format",
+          "v": "SolidWorks part (.SLDPRT)"
+        },
+        {
+          "k": "Main features",
+          "v": "Extrudes, cuts, circular patterns and chamfers"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "A 90° pipe elbow with a square flange at each end. Each flange has four bolt holes laid out as a circular pattern, and the edges are chamfered."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/cad-part2.jpg",
+          "cap": "90° flanged pipe elbow, SolidWorks model",
+          "r": 1.333
+        }
+      ],
+      "files": [
+        {
+          "name": "90° flanged pipe elbow (3D model)",
+          "href": "files/cad/Flanged_Pipe_Elbow_90.SLDPRT",
+          "type": "SolidWorks part · SLDPRT",
+          "size": "239 KB"
+        }
+      ]
+    },
+    {
+      "id": "fork-end",
+      "h": "Fork end link",
+      "tool": "SolidWorks",
+      "img": "img/proj/cad-part3.jpg",
+      "note": "Knuckle-joint style fork with a pin hole and a cylindrical eye.",
+      "specs": [
+        {
+          "k": "Format",
+          "v": "SolidWorks part (.SLDPRT)"
+        },
+        {
+          "k": "Main features",
+          "v": "Boss and cut extrudes"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "A fork end in the style of a knuckle joint: a two-prong fork with a cross pin hole on top, joined to a cylindrical eye below."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/cad-part3.jpg",
+          "cap": "Fork end link, SolidWorks model",
+          "r": 1.333
+        }
+      ],
+      "files": [
+        {
+          "name": "Fork end link (3D model)",
+          "href": "files/cad/Fork_End_Link.SLDPRT",
+          "type": "SolidWorks part · SLDPRT",
+          "size": "119 KB"
+        }
+      ]
+    },
+    {
+      "id": "r1-bending-strip",
+      "h": "Shape-memory reference strip (R1)",
+      "tool": "SolidWorks",
+      "img": "img/proj/smp-drawing.jpg",
+      "project": "smp-almanac",
+      "note": "R1 bending specimen, 80 × 10 × 2 mm, with a 1:1 drawing for printing.",
+      "specs": [
+        {
+          "k": "Size",
+          "v": "80 × 10 × 2 mm"
+        },
+        {
+          "k": "Material",
+          "v": "MM-25 SMP filament"
+        },
+        {
+          "k": "Made by",
+          "v": "FDM 3D printing"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "The R1 strip is the common baseline for every test in the Shape-Memory Filament Almanac. Its simple, flat geometry makes bending, recovery and force results easy to compare between print settings."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/smp-drawing.jpg",
+          "cap": "The R1 strip drawing, SolidWorks",
+          "r": 0.773
+        },
+        {
+          "t": "h",
+          "x": "From drawing to part"
+        },
+        {
+          "t": "p",
+          "x": "The strip was modelled in SolidWorks, drawn at 1:1 and printed on an FDM printer in MM-25 shape-memory filament."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/smp-strip.jpg",
+              "cap": "The printed R1 strip",
+              "r": 1.335
+            },
+            {
+              "src": "img/proj/smp-view1.jpg",
+              "cap": "Layer pattern up close",
+              "r": 0.985
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "R1 bending strip drawing",
+          "href": "files/cad/R1_Bending_Strip_Drawing.pdf",
+          "type": "PDF",
+          "size": "61 KB"
+        }
+      ]
+    },
+    {
+      "id": "pulley-assembly",
+      "h": "Pulley & bearing-support assembly",
+      "tool": "CAD render",
+      "img": "img/proj/pulley-cad.jpg",
+      "project": "sma-pulley",
+      "note": "Pulley wheel on twin bearing supports for the SMA pulley rig.",
+      "specs": [
+        {
+          "k": "Part of",
+          "v": "SMA pulley system"
+        },
+        {
+          "k": "Drive",
+          "v": "NiTi shape-memory wire"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "The pulley turns on a shaft carried by two bearing supports. A heated NiTi wire pulls the pulley round to lift the load."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pulley-cad.jpg",
+          "cap": "Pulley and bearing-support assembly",
+          "r": 1.745
+        },
+        {
+          "t": "h",
+          "x": "Built version"
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pulley-prototype.jpg",
+              "cap": "The finished prototype",
+              "r": 0.462
+            },
+            {
+              "src": "img/proj/pulley-testing.jpg",
+              "cap": "Load testing the rig",
+              "r": 0.839
+            }
+          ]
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "pulley-frame",
+      "h": "Pulley support frame",
+      "tool": "CATIA V5",
+      "img": "img/proj/pulley-frame-cad.jpg",
+      "project": "sma-pulley",
+      "note": "Base plate and mast that carry the pulley and the NiTi wire.",
+      "specs": [
+        {
+          "k": "Part of",
+          "v": "SMA pulley system"
+        },
+        {
+          "k": "Made by",
+          "v": "Cutting and welding"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "The frame is a base plate with a vertical mast. It holds the pulley assembly at a working height and anchors the shape-memory wire."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pulley-frame-cad.jpg",
+          "cap": "Support frame in CATIA V5",
+          "r": 1.693
+        },
+        {
+          "t": "h",
+          "x": "Built version"
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pulley-fabrication.jpg",
+              "cap": "Fabricating the frame",
+              "r": 0.749
+            },
+            {
+              "src": "img/proj/pulley-frame.jpg",
+              "cap": "The welded frame",
+              "r": 0.581
+            }
+          ]
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "sma-actuator",
+      "h": "SMA bending actuator",
+      "tool": "ANSYS",
+      "img": "img/proj/gr-ansys.jpg",
+      "project": "sma-grappler",
+      "note": "Curved soft-actuator geometry and its simulated deformation for the gripper.",
+      "specs": [
+        {
+          "k": "Part of",
+          "v": "SMA robotic grappler arm"
+        },
+        {
+          "k": "Layout",
+          "v": "SMA wire in PDMS with glass fibre"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "A curved actuator that bends like a finger when its embedded shape-memory wire heats up and contracts. It is the building block of the gripper concept."
+        },
+        {
+          "t": "img",
+          "src": "img/proj/gr-design.jpg",
+          "cap": "Proposed actuator layout",
+          "r": 2.09
+        },
+        {
+          "t": "img",
+          "src": "img/proj/gr-ansys.jpg",
+          "cap": "Simulated deformation in ANSYS",
+          "r": 2.108
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "compression-specimen",
+      "h": "Compression specimen model",
+      "tool": "ANSYS",
+      "img": "img/proj/pm-model.jpg",
+      "project": "pm-composites",
+      "note": "Cylindrical pellet modelled, meshed and loaded for compression analysis.",
+      "specs": [
+        {
+          "k": "Part of",
+          "v": "Powder metallurgy composites"
+        },
+        {
+          "k": "Mesh",
+          "v": "1 mm elements"
+        }
+      ],
+      "story": [
+        {
+          "t": "p",
+          "x": "A model of the sintered pellet, used to simulate how pure aluminium and the 2% composites deform under compression."
+        },
+        {
+          "t": "row",
+          "imgs": [
+            {
+              "src": "img/proj/pm-model.jpg",
+              "cap": "Specimen geometry",
+              "r": 1.792
+            },
+            {
+              "src": "img/proj/pm-mesh.jpg",
+              "cap": "1 mm mesh",
+              "r": 0.981
+            }
+          ]
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pm-load.jpg",
+          "cap": "Compressive load on the top face",
+          "r": 2.492
+        },
+        {
+          "t": "img",
+          "src": "img/proj/pm-deform.jpg",
+          "cap": "Directional deformation result",
+          "r": 2.493
+        }
+      ],
+      "files": []
+    }
+  ],
+  "skills": [
+    {
+      "h": "CAD & design",
+      "items": [
+        "SolidWorks",
+        "CATIA V5",
+        "AutoCAD",
+        "Creo",
+        "3D modelling",
+        "Technical drawings"
+      ]
+    },
+    {
+      "h": "Simulation & analysis",
+      "items": [
+        "ANSYS Mechanical",
+        "FEA (static & transient)",
+        "Experimental data analysis",
+        "MATLAB (Onramp)",
+        "Git basics"
+      ]
+    },
+    {
+      "h": "Manufacturing & testing",
+      "items": [
+        "Powder metallurgy & sintering",
+        "Prototype fabrication",
+        "Mechanical assembly",
+        "Compression & density testing",
+        "FDM 3D printing",
+        "Quality documentation"
+      ]
+    },
+    {
+      "h": "Mechatronics",
+      "items": [
+        "PLC (SPS) programming basics",
+        "Safety programming basics",
+        "Reading EPLAN drawings",
+        "Arduino",
+        "Sensors (LDR)",
+        "Servo mechanisms",
+        "Shape-memory materials (SMA, SMP)",
+        "Basic electronics"
+      ]
+    },
+    {
+      "h": "Currently learning",
+      "items": [
+        "Python",
+        "ROS 2",
+        "German (B1, technical German)"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "l": "English",
+      "lv": "C1",
+      "p": 85
+    },
+    {
+      "l": "German",
+      "lv": "A2, B1 in progress",
+      "p": 40
+    },
+    {
+      "l": "Malayalam",
+      "lv": "Native",
+      "p": 100
+    },
+    {
+      "l": "Tamil",
+      "lv": "Proficient",
+      "p": 80
+    }
+  ],
+  "education": [
+    {
+      "deg": "M.Eng. Mechatronics and Robotics",
+      "school": "Hochschule Schmalkalden, Germany",
+      "date": "Oct 2025 – Present",
+      "note": "Mechatronics, robotics, automation, engineering design and simulation."
+    },
+    {
+      "deg": "B.Tech. Mechanical Engineering",
+      "school": "SRM Institute of Science and Technology, Chennai, India",
+      "date": "Sep 2021 – Jul 2025",
+      "note": "CGPA 9.14 / 10 · Gold Medal, SRM Research Day 2025 · University listed H+ in the German anabin database."
+    }
+  ],
+  "certs": [
+    {
+      "cat": "Technical",
+      "t": "SUAS Premier Course (Microcredential)",
+      "by": "Hochschule Schmalkalden · funded by BMFTR & DAAD",
+      "d": "Aug – Nov 2026",
+      "img": "img/cert/suas-premier.jpg",
+      "s": "Four-month programme for international engineers: PLC (SPS) and safety programming, Git basics and reading EPLAN drawings; 150 hours of German towards B1 plus 60 hours of technical German; career coaching and German company visits."
+    },
+    {
+      "cat": "Technical",
+      "t": "Robotics",
+      "by": "NPTEL · IIT Kharagpur",
+      "d": "Jul – Sep 2023",
+      "img": "img/cert/nptel-robotics.jpg",
+      "s": "8-week national online course on robot kinematics, dynamics and control. Passed the proctored exam with a 55% consolidated score."
+    },
+    {
+      "cat": "Technical",
+      "t": "Theory & Practice of Non-Destructive Testing",
+      "by": "NPTEL · IIT Madras",
+      "d": "Jan – Mar 2024",
+      "img": "img/cert/nptel-ndt.jpg",
+      "s": "8-week course on NDT methods used to inspect parts without damaging them. Elite certificate, 62% consolidated score."
+    },
+    {
+      "cat": "Technical",
+      "t": "Programming & Commissioning of Industrial Robots",
+      "by": "SRM IST, Ramapuram",
+      "d": "2022 – 23",
+      "img": "img/cert/robot-programming.jpg",
+      "s": "Value-added course on programming and commissioning industrial robots. Completed with First Class."
+    },
+    {
+      "cat": "Technical",
+      "t": "AutoCAD Certification Course",
+      "by": "KKMSoft · Autodesk Training Center",
+      "d": "2021 – 22",
+      "img": "img/cert/autocad.jpg",
+      "s": "Certification course in AutoCAD 2D drafting and drawing, at an Autodesk Authorized Training Center."
+    },
+    {
+      "cat": "Technical",
+      "t": "Industrial Design Visualisation & Conceptualisation",
+      "by": "MSME Technology Development Centre (CFTI), Chennai",
+      "d": "Oct 2023",
+      "img": "img/cert/msme.jpg",
+      "s": "Three-day Government of India training on turning product ideas into industrial design concepts and visualisations."
+    },
+    {
+      "cat": "Technical",
+      "t": "MATLAB Onramp",
+      "by": "MathWorks",
+      "d": "Dec 2026",
+      "img": "img/cert/matlab.jpg",
+      "s": "Self-paced course on MATLAB fundamentals: variables, arrays, plotting and scripts. Completed 100%."
+    },
+    {
+      "cat": "Conferences",
+      "t": "ICAAMME'25: Titanium under Compression",
+      "by": "Easwari Engineering College",
+      "d": "19 Mar 2025",
+      "img": "img/cert/icaamme.jpg",
+      "s": "Presented the paper 'Finite Element Simulation of Titanium under Compression' at this international conference."
+    },
+    {
+      "cat": "Conferences",
+      "t": "NCETMEA'25: Titanium under Forging",
+      "by": "SRM IST, Ramapuram",
+      "d": "7 Apr 2025",
+      "img": "img/cert/ncetmea.jpg",
+      "s": "Presented paper D007, 'Numerical and Finite Element Simulation of Titanium Components under Forging', at this national conference."
+    },
+    {
+      "cat": "Industry",
+      "t": "15th International Engineering Week",
+      "by": "Hochschule Schmalkalden",
+      "d": "1 – 5 Dec 2025",
+      "img": "img/cert/engineering-week.jpg",
+      "s": "Took part in the university's week-long international engineering programme with students and faculty from partner schools."
+    },
+    {
+      "cat": "Industry",
+      "t": "INDUSTRIE INTOUCH Thüringens Süden",
+      "by": "Sandvik Tooling Supply Schmalkalden",
+      "d": "10 Nov 2026",
+      "img": "img/cert/industrie-intouch.jpg",
+      "s": "Career-information event (academicMATCH) hosted at Sandvik Tooling Supply's Schmalkalden site, connecting students with regional industry."
+    },
+    {
+      "cat": "Beyond engineering",
+      "t": "NSS Volunteer Coordination",
+      "by": "SRM IST, Ramapuram · NSS",
+      "d": "2022 – 23",
+      "img": "img/cert/nss-road.jpg",
+      "s": "Appreciation for coordinating a road safety & traffic awareness rally (Mar 2023) and a drug de-addiction awareness programme (Nov 2022)."
+    },
+    {
+      "cat": "Beyond engineering",
+      "t": "Drum Kit, Grade 5",
+      "by": "Trinity College London",
+      "d": "2019",
+      "img": "img/cert/trinity-drums.jpg",
+      "s": "Graded music performance exams in drum kit from Grade 1 to Grade 5, with merits along the way."
+    }
+  ],
+  "contact": {
+    "email": "adii200322@gmail.com",
+    "phone": "+49 15223236672",
+    "linkedin": "https://www.linkedin.com/in/aditya-jayarajan22"
+  },
+  "stickers": [
+    "Gold medal · Research Day ’25",
+    "M.Eng. @ HS Schmalkalden"
+  ],
+  "marquee": [
+    "SolidWorks",
+    "CATIA V5",
+    "ANSYS",
+    "FEA",
+    "Powder metallurgy",
+    "3D printing",
+    "Arduino",
+    "Shape-memory alloys",
+    "Prototyping",
+    "Mechatronics",
+    "Robotics",
+    "Python",
+    "ROS 2"
+  ],
+  "sections": []
+}
+</script>
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:66px}
+.logo{font:800 18px Outfit,sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--pri);color:var(--onP);display:grid;place-items:center;font:800 14px Outfit;font-style:normal;transform:rotate(-6deg)}
+.links{display:flex;gap:4px 6px;flex-wrap:wrap;list-style:none;margin:0;padding:0;font-size:14.5px;font-weight:500}
+.links a{text-decoration:none;padding:7px 12px;border-radius:999px;display:block}.links a:hover{background:var(--ink);color:var(--bg)}
+#mb{display:none;background:var(--paper);border:1px solid var(--line);border-radius:999px;min-height:42px;padding:0 16px;cursor:pointer}
+@media(max-width:920px){#mb{display:block}.links{display:none;position:absolute;left:0;right:0;top:66px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px max(4vw,18px) 18px;flex-direction:column;font-size:16px}.links.open{display:flex}}
+
+.hero{background:var(--heroBg);color:var(--heroInk);position:relative;overflow:hidden;padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--heroInk) 16%,transparent) 1.4px,transparent 1.6px);background-size:22px 22px;mask-image:linear-gradient(120deg,transparent 35%,#000)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(36px,6vw,84px);align-items:center}
+.hi{display:inline-flex;align-items:center;gap:10px;font:600 15px Inter;background:var(--paper);color:var(--ink);padding:7px 16px 7px 8px;border-radius:999px;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.hi b{width:22px;height:22px;border-radius:50%;background:var(--pri);display:grid;place-items:center}
+.hi b::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--onP)}
+.hero h1{font-size:clamp(48px,7.6vw,96px);font-weight:800;letter-spacing:-.035em;margin:22px 0 14px;line-height:.95}
+.hero h1 span{display:block}
+.hero .role{font:600 clamp(17px,1.8vw,21px) Outfit;margin:0;display:inline-block;background:var(--hl);color:var(--onH);padding:6px 14px;border-radius:10px;transform:rotate(-1deg)}
+.hero .line{font-size:clamp(16px,1.5vw,18.5px);max-width:50ch;margin:20px 0 0;opacity:.88}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:14.5px;font-weight:500;opacity:.8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s;background:var(--paper);color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.btn.pr{background:var(--pri);color:var(--onP)}
+.hero .btn{border-color:var(--dk);box-shadow:3px 3px 0 var(--dk)}.hero .btn:hover{box-shadow:5px 5px 0 var(--dk)}
+.hero .btn:not(.pr){background:var(--l);color:var(--dk)}
+.hero .btn.pr{background:var(--hl);color:var(--onH)}
+.ph{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:4/5;margin:20px}
+.ph::before{content:"";position:absolute;inset:0;background:var(--hl);border-radius:28px;transform:translate(18px,18px) rotate(4deg)}
+.ph img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:28px;border:4px solid var(--l);transform:rotate(-3deg);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.stk{position:absolute;font:700 14px Outfit;padding:9px 16px;border-radius:999px;color:var(--dk);box-shadow:0 6px 16px rgba(0,0,0,.2);white-space:nowrap;z-index:2;animation:bob 4s ease-in-out infinite}
+.stk.a{background:var(--a1);color:var(--o1);top:6%;left:-14%;transform:rotate(-8deg)}
+.stk.b{background:var(--l);color:var(--dk);bottom:4%;right:-10%;transform:rotate(6deg);animation-delay:-2s}
+@keyframes bob{50%{translate:0 -6px}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.ph{width:min(72%,280px);justify-self:start;margin-left:24px}.stk.a{left:-8%}.stk.b{right:-18%}}
+.tick{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;padding:16px 0;font:700 clamp(17px,2vw,22px) Outfit}
+.tick div{display:inline-flex;gap:28px;animation:mq 38s linear infinite;padding-right:28px}
+.tick span::after{content:"✦";margin-left:28px;color:var(--hl)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,56px)}
+.st{border-radius:20px;padding:20px 22px;background:var(--c);color:var(--on);transform:rotate(var(--t,0deg));transition:transform .2s}
+.st:hover{transform:rotate(0) scale(1.03)}
+.st b{display:block;font:800 clamp(30px,3.4vw,42px) Outfit;line-height:1}.st span{font-size:14px;font-weight:500;opacity:.92}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div id="home"></div>
+<div id="story" hidden></div>
+
+<style>
+.sh{display:flex;align-items:end;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,44px)}
+.sh h2{font-size:clamp(36px,5vw,58px);font-weight:800;letter-spacing:-.03em}
+.sh h2 em{font-style:normal;color:var(--c,var(--pri))}
+.sh p{margin:10px 0 0;color:var(--muted);max-width:56ch;font-size:16.5px}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
+.pc{display:flex;flex-direction:column;text-decoration:none;background:var(--paper);border:2px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:6px 6px 0 var(--c);transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:10px 10px 0 var(--c)}
+.pc .im{background:var(--c);position:relative;aspect-ratio:16/11;overflow:hidden}
+.pc .im img{position:absolute;left:22px;right:22px;bottom:0;top:46px;width:calc(100% - 44px);height:calc(100% - 46px);object-fit:cover;border-radius:14px 14px 0 0;border:3px solid var(--paper);border-bottom:0;background:var(--paper)}
+.pc .n{position:absolute;top:14px;right:18px;font:800 15px Outfit;color:var(--on);opacity:.95}
+.pc .bd{position:absolute;top:14px;left:18px;font:700 12.5px Inter;background:var(--paper);color:var(--ink);padding:5px 11px;border-radius:999px}
+.pc .tx{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1;border-top:2px solid var(--ink)}
+.pc .tg{font:600 13px Inter;color:var(--muted)}
+.pc h3{font-size:22px}
+.pc p{margin:0;color:var(--muted);font-size:15px}
+.pc .go{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14.5px}
+.pc .go b{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;transition:transform .2s}
+.pc:hover .go b{transform:rotate(-45deg);background:var(--c);color:var(--on)}
+</style>
+
+<style>
+.jobs{display:grid;gap:20px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;background:var(--bg);border-radius:24px;padding:28px;border:2px solid var(--line);position:relative}
+.job::before{content:"";position:absolute;left:-2px;top:28px;bottom:28px;width:6px;border-radius:0 6px 6px 0;background:var(--c)}
+.job .d{font:700 15px Outfit;display:inline-block;background:var(--c);color:var(--on);padding:5px 12px;border-radius:999px;white-space:nowrap}
+.job .pl{font-size:14px;color:var(--muted);margin-top:8px}
+.job h3{font-size:23px}.job .org{font-weight:600;margin-top:4px;color:var(--c)}
+.job ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}.job li{margin:5px 0}
+.doc{margin-top:16px;display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:6px 16px 6px 6px;cursor:pointer;font-size:14px;font-weight:600;box-shadow:3px 3px 0 var(--c)}
+.doc img{width:34px;height:44px;object-fit:cover;border-radius:6px}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:10px;padding:24px}}
+.cadg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
+.cad{background:var(--paper);border:2px solid var(--line);border-radius:22px;overflow:hidden;cursor:zoom-in;text-align:left;padding:0;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.cad:hover{transform:translateY(-4px);border-color:var(--c)}
+.cad .im{aspect-ratio:4/3;background:#fff;position:relative}
+.cad .im img{width:100%;height:100%;object-fit:contain;padding:12px}
+.cad .tl{position:absolute;left:12px;top:12px;font:700 12.5px Inter;background:var(--c);color:var(--on);padding:4px 11px;border-radius:999px}
+.cad .tx{padding:18px 20px 22px;border-top:2px dashed var(--line)}
+.cad .n{font:800 13px Outfit;color:var(--muted)}
+.cad .im{overflow:hidden}.cad .im img{position:absolute;inset:0}.cad .tl{z-index:1}
+.cad{text-decoration:none;color:inherit}.cad .op{display:inline-block;margin-top:12px;font-weight:600;font-size:14.5px;color:var(--ink)}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:0 0 18px}
+.spec div{background:color-mix(in srgb,var(--c) 10%,var(--paper));border-radius:14px;padding:14px 16px}
+.spec dt{font-size:13px;color:var(--muted);font-weight:600}.spec dd{margin:2px 0 0;font-weight:600}
+.dlg{display:grid;gap:12px;margin:0 0 18px}
+.dl{display:flex;align-items:center;gap:16px;padding:14px 18px;border:2px solid var(--ink);border-radius:16px;background:var(--paper);text-decoration:none;color:var(--ink);box-shadow:4px 4px 0 var(--c);transition:transform .15s}
+.dl:hover{transform:translate(-2px,-2px)}
+.dl .fi{flex:none;width:46px;height:46px;border-radius:12px;background:var(--c);color:var(--on);display:grid;place-items:center}
+.dl b{display:block;font-family:Outfit,sans-serif;font-size:17px}.dl small{color:var(--muted);font-size:13.5px}
+.dl .dn{margin-left:auto;font-weight:700;font-size:14px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;white-space:nowrap}
+.facts a{color:inherit}
+.cad h3{font-size:19px;margin:4px 0 6px}.cad p{margin:0;color:var(--muted);font-size:14.5px}
+</style>
+
+<style>
+.skg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.sk{border-radius:22px;padding:24px;background:color-mix(in srgb,var(--c) 14%,var(--paper));border:2px solid color-mix(in srgb,var(--c) 35%,transparent)}
+.sk h3{font-size:19px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line)}
+.sk .chips span{border-color:color-mix(in srgb,var(--c) 40%,transparent)}
+.langs{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px 28px;background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:24px}
+.lg .top{display:flex;justify-content:space-between;gap:10px;font-size:15px}.lg .top b{font-family:Outfit}.lg .top span{color:var(--muted);font-size:13.5px;text-align:right}
+.bar{height:10px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c);border-radius:9px}
+.xg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.xc{background:var(--paper);border:2px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:5px 5px 0 var(--c);display:flex;flex-direction:column}
+.xi{display:block;padding:0;border:0;border-bottom:2px solid var(--ink);background:#fff;cursor:zoom-in;aspect-ratio:16/10}
+.xi img{width:100%;height:100%;object-fit:cover}
+.xc .tx{padding:20px 22px 22px}.xc .m{font:700 13px Inter;color:var(--c)}.xc h3{font-size:20px;margin:4px 0 8px}.xc p{margin:0 0 10px;color:var(--muted);font-size:15px}
+.xc a{font-weight:600;color:var(--ink)}
+.edg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px}
+.ed{background:var(--paper);border:2px solid var(--ink);border-radius:24px;padding:28px;box-shadow:6px 6px 0 var(--c)}
+.ed .d{font:700 14px Outfit;color:var(--c)}.ed h3{font-size:23px;margin:8px 0 4px}.ed .s{font-weight:600}
+.ed p{color:var(--muted);margin:12px 0 0;font-size:15px}
+</style>
+
+<style>
+.filt{display:flex;flex-wrap:wrap;gap:8px}
+.filt button{min-height:42px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--paper);cursor:pointer;font-size:14px;font-weight:600}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:20px}
+.flip{perspective:1400px;height:300px;cursor:pointer;background:none;border:0;padding:0;text-align:left;display:block;width:100%}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;overflow:hidden;border:2px solid var(--line);background:var(--paper)}
+.front{display:flex;flex-direction:column;padding:22px}
+.front::before{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:var(--c);opacity:.18}
+.front .ic{width:48px;height:48px;border-radius:14px;background:var(--c);color:var(--on);display:grid;place-items:center;position:relative}
+.front .cat{font:700 13px Inter;color:var(--c);margin-top:18px}
+.front h3{font-size:19px;margin:6px 0 8px}
+.front .by{font-size:14px;color:var(--muted)}
+.front .dt{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13.5px;color:var(--muted);padding-top:12px;border-top:2px dashed var(--line)}
+.front .dt b{font-weight:700;color:var(--ink)}
+.sum{position:absolute;inset:auto 0 0 0;background:var(--c);color:var(--on);padding:20px 22px 22px;transform:translateY(101%);transition:transform .35s cubic-bezier(.2,.7,.2,1);font-size:14.5px;line-height:1.55;font-weight:500}
+.sum b{display:block;font:800 14px Outfit;margin-bottom:6px}
+@media(hover:hover){.flip:not(.on):hover .sum,.flip:not(.on):focus-visible .sum{transform:none}}
+@media(hover:none){.sum{position:static;transform:none;background:none;color:var(--muted);padding:0;font-size:13.5px;margin-top:6px;font-weight:400}.sum b{display:none}.flip{height:auto;min-height:300px}.flip .in{min-height:300px}}
+.back{transform:rotateY(180deg);background:#fff;display:flex;flex-direction:column;border-color:var(--c)}
+.back img{flex:1;min-height:0;width:100%;object-fit:contain;padding:10px;background:#fff}
+.back .bb{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:13px;color:var(--on);background:var(--c)}
+.back .bb span{font-weight:700;cursor:zoom-in;background:#fff;color:#111;border-radius:999px;padding:3px 10px}
+</style>
+
+<style>
+.contact{background:var(--pri);color:var(--onP);position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--hl);right:-160px;bottom:-260px;opacity:.9}
+.contact::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:var(--a1);right:300px;top:-60px;opacity:.85}
+.contact .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact h2{font-size:clamp(40px,6vw,72px);font-weight:800;letter-spacing:-.03em;line-height:.98}
+.contact h2 span{color:var(--hl)}
+.contact p{max-width:44ch;margin:16px 0 0;font-size:17px;opacity:.92}
+.contact .btn{border-color:var(--dk);box-shadow:3px 3px 0 var(--dk)}.contact .btn:not(.y){background:var(--l);color:var(--dk)}
+.btn.y{background:var(--hl);color:var(--onH)}
+.cl{display:grid;gap:12px}
+.cl a,.cl div{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;background:var(--l);color:var(--dk);border:2px solid var(--dk);text-decoration:none;overflow-wrap:anywhere;box-shadow:4px 4px 0 var(--dk);transition:transform .15s}
+.cl a:hover{transform:translate(-2px,-2px)}
+.cl i{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font:800 16px Outfit;font-style:normal}
+.cl small{display:block;font-size:12.5px;color:color-mix(in srgb,var(--dk) 65%,var(--l))}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-block:22px}
+@media(max-width:780px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+
+<style>
+/* project story page */
+.sp-top{background:var(--c);color:var(--on);position:relative;overflow:hidden;padding:28px 0 clamp(48px,7vw,80px)}
+.sp-top::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--on) 22%,transparent) 1.4px,transparent 1.6px);background-size:22px 22px;mask-image:linear-gradient(110deg,transparent 40%,#000)}
+.sp-top .wrap{position:relative}
+.back-l{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;background:var(--l);color:var(--dk);border-radius:999px;padding:8px 16px;border:2px solid var(--dk);box-shadow:3px 3px 0 var(--dk)}
+.sp-top .tg{margin-top:clamp(28px,5vw,52px);display:flex;flex-wrap:wrap;gap:8px}
+.sp-top .tg span{font:600 13.5px Inter;background:color-mix(in srgb,var(--on) 18%,transparent);padding:5px 12px;border-radius:999px}
+.sp-top .tg span.w{background:var(--on);color:var(--c)}
+.sp-top h1{font-size:clamp(38px,6vw,72px);font-weight:800;letter-spacing:-.03em;margin:16px 0 14px;max-width:18ch}
+.sp-top .lead{font-size:clamp(17px,1.8vw,21px);max-width:52ch;margin:0;opacity:.95}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:-34px;position:relative;z-index:2}
+.facts>div{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:16px 20px;box-shadow:4px 4px 0 var(--c)}
+.facts small{display:block;font-size:12.5px;color:var(--muted);font-weight:600}
+.facts b{font-weight:600;font-size:15px}
+.facts .chips{margin-top:6px}.facts .chips span{font-size:12.5px;padding:3px 9px}
+@media(max-width:760px){.facts{grid-template-columns:1fr}}
+.art{max-width:820px;margin:0 auto;padding:clamp(40px,6vw,72px) max(4vw,18px) 40px}
+.art h2{font-size:clamp(26px,3vw,34px);font-weight:800;margin:44px 0 12px;display:flex;align-items:center;gap:12px}
+.art h2::before{content:"";width:14px;height:14px;border-radius:4px;background:var(--c);transform:rotate(45deg);flex:none}
+.art p{font-size:17.5px;line-height:1.75;margin:0 0 18px}
+.art>p:first-child{font-size:clamp(19px,2vw,22px);line-height:1.6;font-weight:500}
+.art ul{margin:0 0 18px;padding:0;list-style:none}
+.art li{font-size:17px;padding:12px 16px 12px 46px;margin:8px 0;background:color-mix(in srgb,var(--c) 10%,var(--paper));border-radius:14px;position:relative}
+.art li::before{content:"✓";position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--c);color:var(--on);font-size:13px;display:grid;place-items:center;font-weight:700}
+.fig{margin:26px 0 30px}
+.fig.one{display:flex;flex-direction:column;align-items:center}
+.fig.one img{max-height:540px;width:auto;max-width:100%}
+.fig img{border-radius:16px;border:2px solid var(--line);background:#fff;cursor:zoom-in;transition:transform .2s}
+.fig img:hover{transform:scale(1.015)}
+.fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
+.fig.row{display:flex;gap:14px;align-items:flex-start}
+.fig.row figure{margin:0;flex:var(--r) 1 0}
+.fig.row img{width:100%;aspect-ratio:var(--r);object-fit:cover}
+.fig.row figcaption{text-align:left;font-size:13.5px}
+@media(max-width:560px){.fig.row{flex-wrap:wrap}.fig.row figure{flex:1 1 calc(50% - 7px)}.fig.row figure:only-child,.fig.row figure:nth-child(3):last-child{flex-basis:100%}}
+.more{border-top:2px dashed var(--line);margin-top:48px;padding-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.more a{display:block;text-decoration:none;border:2px solid var(--ink);border-radius:20px;padding:18px 20px;background:var(--paper);box-shadow:4px 4px 0 var(--c);transition:transform .15s}
+.more a:hover{transform:translate(-2px,-2px)}
+.more small{font-weight:600;color:var(--muted)}.more b{display:block;font:700 18px Outfit;margin-top:4px}
+.more a:last-child{text-align:right}
+@media(max-width:560px){.more{grid-template-columns:1fr}.more a:last-child{text-align:left}}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(14,14,24,.9);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb.show{display:flex}.lb img{max-width:100%;max-height:88vh;object-fit:contain;border-radius:10px;background:#fff}
+.lb button{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--dk);font-size:24px;cursor:pointer}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" aria-label="Close">×</button><img alt=""></div>
+
+<style id="final-version">
+/* ===== Final: dark middle (original colours), white top panel, decorated sections ===== */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:dark}
+body{--a4:#8FA3BF;--o4:#0D213A}
+body .band{position:relative;overflow:hidden;isolation:isolate}
+body .band>.wrap{position:relative;z-index:1}
+body .sh h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,#E0B76A,#F0D49A);margin-top:14px}
+body .front .cat{color:rgba(247,245,240,.72)}
+body .front .ic{box-shadow:0 6px 14px rgba(0,0,0,.25)}
+body .flip .face.front{border-color:rgba(247,245,240,.16)}
+body .cad .im{background:#fff}
+
+/* top section: white panel always */
+body .hero::before{background:linear-gradient(118deg,#2c3f58 0%,#53657d 6%,#6c7d93 16%,#7a8a9f 38%,#8494a8 70%,#8b9aad 100%)!important}
+@media(min-width:821px) and (max-width:1180px){body .hero::before{clip-path:polygon(72% 0,100% 0,100% 100%,60% 100%)!important}body .hero::after{clip-path:polygon(60% 100%,63.6% 88%,96% 88%,93% 100%)!important}}
+body .dots.r{background-image:radial-gradient(rgba(247,245,240,.35) 1.6px,transparent 2px)}
+body .hero::after{background:linear-gradient(180deg,#6f7f94,#66768b)!important}
+
+/* shared decoration pieces */
+#projects::after,#experience::after,#skills::after,#certifications::after,#education::after{content:"";position:absolute;width:116px;height:160px;z-index:0;
+  background-image:radial-gradient(rgba(247,245,240,.28) 1.6px,transparent 2px);background-size:23px 23px}
+
+#projects::before{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(118deg,transparent 49.6%,#E0B76A 49.7%,#F0D49A 49.95%,transparent 50.05%),linear-gradient(118deg,rgba(255,255,255,.04),rgba(255,255,255,.10));
+  clip-path:polygon(70% 0,100% 0,100% 100%,52% 100%)}
+#projects::after{left:18px;top:34px}
+
+#experience{background:#0A1A2E;border-color:transparent}
+#experience::before{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(118deg,transparent 49.6%,rgba(224,183,106,.9) 49.7%,rgba(240,212,154,.9) 49.9%,transparent 50%),linear-gradient(118deg,rgba(255,255,255,.04),rgba(255,255,255,.11));
+  clip-path:polygon(64% 0,100% 0,100% 100%,46% 100%)}
+#experience::after{right:22px;bottom:30px}
+
+#cad::before{content:"";position:absolute;inset:0;z-index:0;
+  background-image:linear-gradient(rgba(247,245,240,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(247,245,240,.08) 1px,transparent 1px),linear-gradient(rgba(247,245,240,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(247,245,240,.035) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;mask-image:radial-gradient(ellipse at 85% 10%,#000 25%,transparent 70%)}
+#cad::after{content:"";position:absolute;right:-40px;top:70px;width:420px;height:3px;border-radius:3px;z-index:0;background:linear-gradient(90deg,transparent,#E0B76A 30%,#F0D49A 70%,transparent);transform:rotate(-33deg);transform-origin:right center}
+
+#skills::before{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(135deg,transparent 49.4%,#E0B76A 49.5%,#F0D49A 49.9%,transparent 50%) right bottom/260px 260px no-repeat,linear-gradient(135deg,transparent 50%,#0A1A2E 50%) right bottom/200px 200px no-repeat,linear-gradient(118deg,rgba(255,255,255,.06),rgba(255,255,255,.02) 45%,transparent 45.1%)}
+#skills::after{left:22px;bottom:40px}
+
+#education::before{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(62deg,transparent 49.7%,#E0B76A 49.8%,#F0D49A 50%,transparent 50.1%),linear-gradient(62deg,rgba(255,255,255,.08),rgba(255,255,255,.03) 60%);
+  clip-path:polygon(0 0,34% 0,22% 100%,0 100%)}
+#education::after{right:28px;top:36px}
+
+#certifications::before{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(118deg,transparent 49.7%,#E0B76A 49.8%,#F0D49A 50%,transparent 50.1%),linear-gradient(118deg,rgba(255,255,255,.02),rgba(255,255,255,.09));
+  clip-path:polygon(78% 0,100% 0,100% 100%,62% 100%)}
+#certifications::after{left:20px;top:30px}
+
+@media(max-width:700px){#projects::before,#experience::before,#certifications::before{clip-path:polygon(88% 0,100% 0,100% 100%,76% 100%)}#education::before{display:none}#projects::after,#skills::after,#certifications::after,#education::after{display:none}#cad::after{width:200px}}
+</style>
+<script>
+{
+const S = JSON.parse(document.getElementById('content').textContent);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COLORS = ['coral', 'mint', 'blue', 'lilac', 'sun'];
+const CATC = {Technical: 'blue', Conferences: 'coral', Industry: 'mint', 'Beyond engineering': 'lilac'};
+const ICON = {
+  Technical: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>',
+  Conferences: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v11H4z"/><path d="M8 20h8M12 15v5M8 9h8"/></svg>',
+  Industry: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 4V10l6 4V5h6v16z"/></svg>',
+  'Beyond engineering': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>'
+};
+S.sections = S.sections || [];
+const nav = [['projects','Projects'],['experience','Experience'],['cad','CAD'],['skills','Skills'],['education','Education'],['certifications','Certificates'], ...S.sections.map(s => [s.id, s.nav || s.title]), ['contact','Contact']];
+const initials = S.name.split(/\s+/).map(w => w[0]).join('').slice(0, 2);
+const [first, ...rest] = S.name.split(' ');
+
+const IC = {
+  bag: '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3h6a2 2 0 0 1 2 2v1h3a2 2 0 0 1 2 2v3H2V8a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2zm0 2v1h6V5H9zM2 13h8v1a2 2 0 0 0 4 0v-1h8v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5z"/></svg>',
+  pin: '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>',
+  clock: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  chev: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>',
+  dl: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f5bd3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>',
+  li: '<svg width="22" height="22" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#0a66c2"/><path fill="#fff" d="M7 9.5h2.6V18H7zM8.3 5.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.2 9.5h2.5v1.2c.4-.7 1.3-1.4 2.7-1.4 2.8 0 3.3 1.8 3.3 4.2V18h-2.6v-4c0-1-.1-2.2-1.4-2.2s-1.6 1-1.6 2.1V18h-2.6z"/></svg>',
+  cup: '<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3zm0 4H6v1a2 2 0 0 0 1.1 1.8A5 5 0 0 1 7 9V7zm10 0v2c0 .3 0 .5-.1.8A2 2 0 0 0 18 8V7h-1z"/></svg>'
+};
+const navHTML = `<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="logo" href="#top"><b>${esc(initials)}</b><span class="dv"></span>${esc(S.name)}</a>
+  <button id="mb" type="button" aria-expanded="false" aria-controls="lk">Menu</button>
+  <ul class="links" id="lk">${nav.map(n => `<li><a href="#${n[0]}">${n[1]}</a></li>`).join('')}</ul>
+</div></nav>`;
+
+const statC = ['coral', 'light', 'mint', 'lilac'], tilt = ['-2deg', '1.5deg', '-1deg', '2deg'];
+const hero = `<header class="hero" id="top"><i class="gl a"></i><i class="gl b"></i><i class="gl c"></i><i class="dots l"></i><i class="cn"></i><i class="sb"></i><i class="dots r"></i><div class="wrap">
+  <div>
+    <span class="hi">${IC.bag}${esc(S.status)}</span>
+    <h1><span>${esc(first)}</span><span>${esc(rest.join(' '))}</span></h1>
+    <p class="role">${esc(S.role)}</p>
+    <p class="line">${esc(S.line)}</p>
+    <div class="meta"><span>${IC.pin}${esc(S.location)}</span>${S.availability.split('·').map((a, k) => `<span>${k ? '' : IC.clock}${esc(a.trim())}</span>`).join('')}</div>
+    <div class="cta"><a class="btn pr" href="#projects">See my projects ${IC.chev}</a><a class="btn" href="${esc(S.cv)}" download>Download CV ${IC.dl}</a><a class="btn" href="${esc(S.contact.linkedin)}" target="_blank" rel="noopener">LinkedIn ${IC.li}</a></div>
+  </div>
+  <div class="ph"><img src="${esc(S.photo)}" alt="Portrait of ${esc(S.name)}"><span class="stk a">${IC.cup}${esc(S.stickers[0])}</span><span class="stk b">${esc(S.stickers[1])}</span></div>
+  <div class="stats" style="grid-column:1/-1">${S.stats.map((s, i) => `<div class="st c-${statC[i % 4]}" style="--t:${tilt[i % 4]}"><b>${esc(s.v)}</b><span>${esc(s.l)}</span></div>`).join('')}</div>
+</div></header>
+<div class="tick" aria-hidden="true"><div>${[...S.marquee, ...S.marquee].map(m => `<span>${esc(m)}</span>`).join('')}</div></div>`;
+
+const pc = (p, i) => `<a class="pc c-${esc(p.color)}" href="#${esc(p.id)}">
+    <div class="im"><span class="bd">${esc(p.badge)}</span><span class="n">${String(i + 1).padStart(2, '0')}</span><img src="${esc(p.cover)}" alt="" loading="lazy"></div>
+    <div class="tx"><span class="tg">${esc(p.tag)} · ${esc(p.date)}</span><h3>${esc(p.title)}</h3><p>${esc(p.short)}</p>
+    <div class="go"><span>Read the project</span><b>→</b></div></div></a>`;
+const projects = `<section class="band" id="projects"><div class="wrap">
+  <div class="sh"><div><h2>Projects</h2><p>Things I’ve designed, built, tested and simulated. Open any project to read the full story with photos.</p></div></div>
+  <div class="pgrid">${S.projects.map(pc).join('')}</div></div></section>`;
+
+const expC = ['blue', 'coral'];
+const exp = `<section class="band alt" id="experience"><div class="wrap">
+  <div class="sh"><div><h2>Experience</h2></div></div>
+  <div class="jobs">${S.experience.map((e, i) => `<article class="job c-${expC[i % 2]}">
+    <div><span class="d">${esc(e.date)}</span><div class="pl">${esc(e.place)}</div></div>
+    <div><h3>${esc(e.role)}</h3><div class="org">${esc(e.org)}</div><ul>${e.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    ${e.doc ? `<button class="doc" type="button" data-zoom="${esc(e.doc)}"><img src="${esc(e.doc)}" alt="" loading="lazy">View internship letter</button>` : ''}</div>
+  </article>`).join('')}</div></div></section>`;
+
+const cad = `<section class="band" id="cad"><div class="wrap">
+  <div class="sh"><div><h2>CAD designs</h2><p>Models and drawings from my projects. Open any design to see more views, details and the files.</p></div></div>
+  <div class="cadg">${S.cad.map((c, i) => `<a class="cad c-${COLORS[i % 5]}" href="#cad-${esc(c.id)}">
+    <div class="im"><span class="tl">${esc(c.tool)}</span><img src="${esc(c.img)}" alt="${esc(c.h)}" loading="lazy"></div>
+    <div class="tx"><div class="n">Design ${String(i + 1).padStart(2, '0')}${(c.files || []).length ? ` · ${c.files.length} file${c.files.length > 1 ? 's' : ''}` : ''}</div><h3>${esc(c.h)}</h3><p>${esc(c.note)}</p><span class="op">Open design →</span></div></a>`).join('')}</div></div></section>`;
+
+const langC = ['blue', 'coral', 'mint', 'lilac'];
+const skills = `<section class="band alt" id="skills"><div class="wrap">
+  <div class="sh"><div><h2>Skills</h2></div></div>
+  <div class="skg">${S.skills.map((g, i) => `<div class="sk c-${COLORS[i % 5]}"><h3>${esc(g.h)}</h3><div class="chips">${g.items.map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`).join('')}</div>
+  <div class="langs" aria-label="Languages">${S.languages.map((l, i) => `<div class="lg c-${langC[i % 4]}"><div class="top"><b>${esc(l.l)}</b><span>${esc(l.lv)}</span></div><div class="bar"><i style="width:${Math.max(0, Math.min(100, +l.p || 0))}%"></i></div></div>`).join('')}</div>
+</div></section>`;
+
+const edu = `<section class="band" id="education"><div class="wrap">
+  <div class="sh"><div><h2>Education</h2></div></div>
+  <div class="edg">${S.education.map((e, i) => `<div class="ed c-${['mint', 'coral'][i % 2]}"><div class="d">${esc(e.date)}</div><h3>${esc(e.deg)}</h3><div class="s">${esc(e.school)}</div><p>${esc(e.note)}</p></div>`).join('')}</div>
+</div></section>`;
+
+const cats = ['All', ...new Set(S.certs.map(c => c.cat))];
+const certs = `<section class="band alt" id="certifications"><div class="wrap">
+  <div class="sh"><div><h2>Certificates</h2><p>Hover over a card for a quick summary. Click or tap it to flip it and see the certificate.</p></div>
+    <div class="filt" role="group" aria-label="Filter certificates">${cats.map((c, i) => `<button type="button" data-f="${esc(c)}" aria-pressed="${i === 0}">${esc(c)}</button>`).join('')}</div></div>
+  <div class="cgrid" id="cg">${S.certs.map(c => `<button class="flip c-${CATC[c.cat] || 'blue'}" type="button" data-c="${esc(c.cat)}" aria-label="${esc(c.t)}: flip to see the certificate" aria-pressed="false">
+    <div class="in">
+      <div class="face front"><div class="ic">${ICON[c.cat] || ICON.Technical}</div><div class="cat">${esc(c.cat)}</div><h3>${esc(c.t)}</h3><div class="by">${esc(c.by)}</div>
+        <div class="sum"><b>About this</b>${esc(c.s)}</div><div class="dt"><span>${esc(c.d)}</span><b>Flip ↻</b></div></div>
+      <div class="face back"><img src="${esc(c.img)}" alt="Certificate: ${esc(c.t)}" loading="lazy"><div class="bb"><span data-zoom="${esc(c.img)}">Enlarge ⤢</span>Tap to flip back</div></div>
+    </div></button>`).join('')}</div>
+</div></section>`;
+
+const extra = S.sections.map((s, i) => `<section class="band${i % 2 ? ' alt' : ''}" id="${esc(s.id)}"><div class="wrap">
+  <div class="sh"><div><h2>${esc(s.title)}</h2>${s.intro ? `<p>${esc(s.intro)}</p>` : ''}</div></div>
+  <div class="xg">${(s.items || []).map((it, k) => `<div class="xc c-${COLORS[k % 5]}">
+    ${it.img ? `<button class="xi" type="button" data-zoom="${esc(it.img)}"><img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy"></button>` : ''}
+    <div class="tx">${it.meta ? `<div class="m">${esc(it.meta)}</div>` : ''}<h3>${esc(it.title)}</h3>${it.text ? `<p>${esc(it.text)}</p>` : ''}${it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.linkText || 'Open link')} →</a>` : ''}</div>
+  </div>`).join('')}</div></div></section>`).join('');
+
+const c = S.contact;
+const contact = `<section class="band contact" id="contact"><div class="wrap">
+  <div><h2>Get in <span>touch</span></h2><p>I am open to Werkstudent positions, internships and engineering projects in Germany. I would be glad to hear from you by email, phone or LinkedIn.</p>
+    <div class="cta"><a class="btn y" href="mailto:${esc(c.email)}">Email me</a><a class="btn" href="${esc(S.cv)}" download>Download CV</a></div></div>
+  <div class="cl">
+    <a href="mailto:${esc(c.email)}"><i style="background:var(--a1);color:var(--o1)">@</i><span><small>Email</small>${esc(c.email)}</span></a>
+    <a href="tel:${esc(c.phone.replace(/\s/g, ''))}"><i style="background:var(--a2);color:var(--o2)">☏</i><span><small>Phone</small>${esc(c.phone)}</span></a>
+    <a href="${esc(c.linkedin)}" target="_blank" rel="noopener"><i style="background:var(--a3);color:var(--o3)">in</i><span><small>LinkedIn</small>${esc(c.linkedin.replace(/^https?:\/\/(www\.)?/, ''))}</span></a>
+    <div><i style="background:var(--a4);color:var(--o4)">⌖</i><span><small>Based in</small>${esc(S.location)}</span></div>
+  </div></div></section>`;
+const foot = `<footer><div class="wrap"><span>© ${new Date().getFullYear()} ${esc(S.name)}</span><span>${esc(S.role)}</span></div></footer>`;
+
+const homeEl = document.getElementById('home'), storyEl = document.getElementById('story');
+homeEl.innerHTML = navHTML + hero + projects + exp + cad + skills + edu + certs + extra + contact + foot;
+
+// ---- project story pages ----
+function block(b) {
+  if (b.t === 'p') return `<p>${esc(b.x)}</p>`;
+  if (b.t === 'h') return `<h2>${esc(b.x)}</h2>`;
+  if (b.t === 'list') return `<ul>${b.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  if (b.t === 'img') return `<figure class="fig one"><img src="${esc(b.src)}" alt="${esc(b.cap)}" data-zoom="${esc(b.src)}" loading="lazy"><figcaption>${esc(b.cap)}</figcaption></figure>`;
+  if (b.t === 'row') return `<div class="fig row">${b.imgs.map(m => `<figure style="--r:${+m.r || 1}"><img src="${esc(m.src)}" alt="${esc(m.cap)}" data-zoom="${esc(m.src)}" loading="lazy"><figcaption>${esc(m.cap)}</figcaption></figure>`).join('')}</div>`;
+  return '';
+}
+function story(i) {
+  const p = S.projects[i], n = S.projects.length;
+  const prev = S.projects[(i - 1 + n) % n], next = S.projects[(i + 1) % n];
+  storyEl.innerHTML = navHTML + `<header class="sp-top c-${esc(p.color)}"><div class="wrap">
+      <a class="back-l" href="#projects">← All projects</a>
+      <div class="tg"><span class="w">${esc(p.badge)}</span><span>${esc(p.tag)}</span><span>${esc(p.date)}</span></div>
+      <h1>${esc(p.title)}</h1><p class="lead">${esc(p.short)}</p></div></header>
+    <div class="wrap c-${esc(p.color)}"><div class="facts"><div><small>My role</small><b>${esc(p.role)}</b></div><div><small>When</small><b>${esc(p.date)}</b></div><div><small>Tools & methods</small><div class="chips">${p.tools.map(t => `<span>${esc(t)}</span>`).join('')}</div></div></div></div>
+    <article class="art c-${esc(p.color)}">${p.story.map(block).join('')}
+      <nav class="more" aria-label="More projects"><a class="c-${esc(prev.color)}" href="#${esc(prev.id)}"><small>← Previous project</small><b>${esc(prev.title)}</b></a><a class="c-${esc(next.color)}" href="#${esc(next.id)}"><small>Next project →</small><b>${esc(next.title)}</b></a></nav>
+    </article>` + foot;
+  document.title = p.title + ' · ' + S.name;
+}
+const FI = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6m0 0-3-3m3 3 3-3"/></svg>';
+function cadPage(i) {
+  const c = S.cad[i], n = S.cad.length, col = COLORS[i % 5];
+  const prev = S.cad[(i - 1 + n) % n], next = S.cad[(i + 1) % n];
+  const proj = S.projects.find(p => p.id === c.project);
+  const files = c.files || [];
+  storyEl.innerHTML = navHTML + `<header class="sp-top c-${col}"><div class="wrap">
+      <a class="back-l" href="#cad">← All CAD designs</a>
+      <div class="tg"><span class="w">Design ${String(i + 1).padStart(2, '0')}</span><span>${esc(c.tool)}</span>${files.length ? `<span>${files.length} downloadable file${files.length > 1 ? 's' : ''}</span>` : ''}</div>
+      <h1>${esc(c.h)}</h1><p class="lead">${esc(c.note)}</p></div></header>
+    <div class="wrap c-${col}"><div class="facts"><div><small>Software</small><b>${esc(c.tool)}</b></div>${(c.specs || []).slice(0, 1).map(s => `<div><small>${esc(s.k)}</small><b>${esc(s.v)}</b></div>`).join('')}<div><small>Project</small><b>${proj ? `<a href="#${esc(proj.id)}">${esc(proj.title)} →</a>` : '—'}</b></div></div></div>
+    <article class="art c-${col}">${(c.story && c.story.length ? c.story : [{t: 'img', src: c.img, cap: c.h}]).map(block).join('')}
+      ${(c.specs || []).length > 1 ? `<h2>Key details</h2><dl class="spec">${c.specs.map(s => `<div><dt>${esc(s.k)}</dt><dd>${esc(s.v)}</dd></div>`).join('')}</dl>` : ''}
+      ${files.length ? `<h2>Files</h2><div class="dlg">${files.map(f => `<a class="dl" href="${esc(f.href)}" download><span class="fi">${FI}</span><span><b>${esc(f.name)}</b><small>${esc(f.type)}${f.size ? ' · ' + esc(f.size) : ''}</small></span><span class="dn">Download</span></a>`).join('')}</div>` : ''}
+      <nav class="more" aria-label="More designs"><a class="c-${COLORS[(i - 1 + n) % n % 5]}" href="#cad-${esc(prev.id)}"><small>← Previous design</small><b>${esc(prev.h)}</b></a><a class="c-${COLORS[(i + 1) % n % 5]}" href="#cad-${esc(next.id)}"><small>Next design →</small><b>${esc(next.h)}</b></a></nav>
+    </article>` + foot;
+  document.title = c.h + ' · ' + S.name;
+}
+let onStory = false;
+function route() {
+  const id = location.hash.slice(1);
+  const i = S.projects.findIndex(p => p.id === id);
+  const ci = S.cad.findIndex(c => 'cad-' + c.id === id);
+  if (i >= 0 || ci >= 0) {
+    if (i >= 0) story(i); else cadPage(ci);
+    homeEl.hidden = true; storyEl.hidden = false; onStory = true;
+    window.scrollTo({top: 0, behavior: 'instant'});
+  } else {
+    const was = onStory; onStory = false;
+    storyEl.hidden = true; storyEl.innerHTML = ''; homeEl.hidden = false; document.title = S.name + ' · Portfolio';
+    if (was || id) { const t = id && document.getElementById(id); if (t) t.scrollIntoView({behavior: was ? 'instant' : 'smooth'}); else if (was) window.scrollTo({top: 0, behavior: 'instant'}); }
+  }
+}
+window.addEventListener('hashchange', route);
+document.querySelector('#home .links a')?.classList.add('on');
+const spy = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) document.querySelectorAll('#home .links a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id)); }); }, {rootMargin: '-45% 0px -50% 0px'});
+document.querySelectorAll('#home section[id]').forEach(s => spy.observe(s));
+route();
+
+// ---- interactions ----
+const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+lb.addEventListener('click', () => lb.classList.remove('show'));
+document.addEventListener('click', e => {
+  const mb = e.target.closest('#mb');
+  if (mb) { const lk = mb.parentNode.querySelector('.links'); mb.setAttribute('aria-expanded', lk.classList.toggle('open')); return; }
+  if (e.target.closest('.links a')) { const lk = e.target.closest('.links'); lk.classList.remove('open'); }
+  const z = e.target.closest('[data-zoom]');
+  if (z && !z.classList.contains('flip')) { e.stopPropagation(); lbImg.src = z.dataset.zoom; lbImg.alt = z.alt || ''; lb.classList.add('show'); lb.querySelector('button').focus(); return; }
+  const f = e.target.closest('.flip');
+  if (f) { const on = f.classList.toggle('on'); f.setAttribute('aria-pressed', on); return; }
+  const fb = e.target.closest('[data-f]');
+  if (fb) {
+    document.querySelectorAll('[data-f]').forEach(b => b.setAttribute('aria-pressed', b === fb));
+    document.querySelectorAll('#cg .flip').forEach(card => { card.hidden = fb.dataset.f !== 'All' && card.dataset.c !== fb.dataset.f; });
+  }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('show'); });
+}
+</script>
+</body>
+</html>
